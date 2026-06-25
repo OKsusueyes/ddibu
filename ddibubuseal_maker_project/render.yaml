@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ddibubuseal-maker
+    runtime: static
+    publishPath: ./
+    buildCommand: ""
